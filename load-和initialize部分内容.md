@@ -44,3 +44,5 @@ Effective Objective-C 2.0编写高质量 iOS 与OSX代码的52个有效方法第
     * 其实load方法貌似又不能用正常的继承来讨论 因为load方法是只要是应用一启动 load方法就会调用
     * 而且子类没实现load方法的时候 只是父类正常调用load方法 子类没有发消息给父类的load方法
   * initialize 执行顺序 父类 -> 子类
+
+在使用clang分析源码实现的时候 注意待分析的文件里边不要使用那些引入了UIKit.h头文件的 可以考虑使用继承自NSObject引入了Foundation.h或者 使用main.m引入了stdio.h这种头文件
