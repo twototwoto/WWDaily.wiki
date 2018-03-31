@@ -1,5 +1,5 @@
 日期：2018-03-31
-# 关于Load 和 initialize
+# 关于load 和 initialize
 参考内容：
 Effective Objective-C 2.0编写高质量 iOS 与OSX代码的52个有效方法第51条
 
@@ -13,6 +13,8 @@ Effective Objective-C 2.0编写高质量 iOS 与OSX代码的52个有效方法第
 
 个人理解：
 * 使用方面：使用initialize方法
+  * 更多使用内容
+    * 目前我用的有在initialize方法中写定导航栏 和TabBar的背景色 背景图片等相关的内容 书上有提到单例中可以使用initialize方法写一些首次使用前的相关操作
 相关内容：
 * 调用次数：load 和 initialize 都是调用一次
 * 调用时机：
