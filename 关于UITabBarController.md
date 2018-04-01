@@ -51,3 +51,13 @@
 }
 
 ```
+
+UITableView底部显示不全 被TabBar遮挡
+```Objective-C
+    self.edgesForExtendedLayout = UIRectEdgeNone;
+    self.automaticallyAdjustsScrollViewInsets = NO;
+    _mainTableView.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
+```
+
+参考网址：
+[UITabBarController+UITableView底部遮盖问题](http://www.cocoachina.com/bbs/read.php?tid=249006)
