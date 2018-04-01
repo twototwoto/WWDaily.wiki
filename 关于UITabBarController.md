@@ -19,6 +19,11 @@
 
 ```
 
+```Objective-C
+   //设置导航栏的leftBarButtonItem
+   self.navigationItem.rightBarButtonItem =   [[UIBarButtonItem alloc]initWithTitle:@"右侧" style:UIBarButtonItemStyleDone target:self action:@selector(rightBarButtonItemClick:)];
+```
+
 根据多个子控制器来创建UITabBarController常用代码
 ```Objective-C
 #pragma mark - 初始化子控制器
