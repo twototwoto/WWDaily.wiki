@@ -16,6 +16,12 @@
     //去除TabBar的顶部的一条线
     [UITabBar appearance].shadowImage = [UIImage new];
     [UITabBar appearance].backgroundImage = [UIImage new];
+    //关闭半透明 不然视图中就会透过TabBar
+    [UITabBar appearance].translucent = NO;
+    //改变TabBar背景色
+    [UITabBar appearance].barTintColor = [UIColor blackColor];
+    //改变TabBar文字颜色
+    [UITabBar appearance].tintColor = [UIColor redColor];
 
 ```
 
