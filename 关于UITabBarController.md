@@ -16,7 +16,7 @@
     //去除TabBar的顶部的一条线
     [UITabBar appearance].shadowImage = [UIImage new];
     [UITabBar appearance].backgroundImage = [UIImage new];
-    //关闭半透明 不然视图中就会透过TabBar
+    //关闭半透明 不然视图中就会透过TabBar 不过如果设置为了NO的时候 当想要隐藏TabBar的时候 TabBar的位置会是黑色的 这个应该类似于导航栏的translucent的特性 导致视图的相对参考物发生了变化
     [UITabBar appearance].translucent = NO;
     //改变TabBar背景色
     [UITabBar appearance].barTintColor = [UIColor blackColor];
@@ -59,5 +59,8 @@ UITableView底部显示不全 被TabBar遮挡
     _mainTableView.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
 ```
 
+
+
 参考网址：
 [UITabBarController+UITableView底部遮盖问题](http://www.cocoachina.com/bbs/read.php?tid=249006)
+[iOS 导航栏的那些事儿](https://www.jianshu.com/p/c8ffb2bdda91)
